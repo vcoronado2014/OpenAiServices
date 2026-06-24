@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "vNwUk4gS1mQ=",
+  "dgSpecHash": "Hj917Y9+De4=",
   "success": true,
-  "projectFilePath": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\MiIA.WebApi.csproj",
+  "projectFilePath": "D:\\CURSO_IA_NET8\\PROYECTOS\\SPLUCION_IA_GIT\\OpenAiServices\\MiIA.WebApi\\MiIA.WebApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\vcoro\\.nuget\\packages\\azure.ai.openai\\2.1.0\\azure.ai.openai.2.1.0.nupkg.sha512",
     "C:\\Users\\vcoro\\.nuget\\packages\\azure.core\\1.44.1\\azure.core.1.44.1.nupkg.sha512",

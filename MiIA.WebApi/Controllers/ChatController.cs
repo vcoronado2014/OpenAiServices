@@ -32,7 +32,7 @@ namespace MiIA.WebApi.Controllers
             return Ok(new { respuestaIA = respuesta });
         }
 
-        // Endpoint 2: Conversación fluida con memoria (Stateful)
+        // Endpoint 2: Conversación fluida con memoria Stateful
         [HttpPost("conversar")]
         public async Task<IActionResult> ConversarConIA([FromBody] List<MensajeDto> historialDto)
         {
