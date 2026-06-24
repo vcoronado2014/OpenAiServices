@@ -32,18 +32,22 @@ namespace MiIA.WebApi.Controllers
             return Ok(new { respuestaIA = respuesta });
         }
 
-        // Endpoint 2: Conversación fluida con memoria Stateful
+        // Endpoint 2: Conversación fluida con memoria (Stateful)
         [HttpPost("conversar")]
         public async Task<IActionResult> ConversarConIA([FromBody] List<MensajeDto> historialDto)
         {
             if (historialDto == null || !historialDto.Any())
+            {
                 return BadRequest("El historial de conversación no puede estar vacío.");
+            }
 
+            // Reconstruimos el contexto requerido por el SDK moderno
             var listaMensajes = new List<ChatMessage>();
 
-            // Inyectamos personalidad al asistente virtual de Foundry
-            listaMensajes.Add(new SystemChatMessage("Eres un asistente virtual de soporte técnico corporativo de élite. Sé breve y profesional."));
+            // Inyectamos un mensaje de sistema inicial para darle la personalidad y restricciones al gpt-4.1-mini
+            listaMensajes.Add(new SystemChatMessage("Eres un asistente virtual de soporte técnico corporativo de élite. Sé breve, preciso y profesional."));
 
+            // Mapeamos recursivamente el historial del cliente hacia los tipos nativos del SDK
             foreach (var msg in historialDto)
             {
                 if (msg.Rol.ToLower() == "user")
@@ -56,9 +60,12 @@ namespace MiIA.WebApi.Controllers
                 }
             }
 
+            // Enviamos todo el bloque contextual acumulado al Wrapper
             var respuestaIA = await _aiService.ResponderConHistorialAsincrona(listaMensajes);
+
             return Ok(new { respuestaIA = respuestaIA });
         }
+
 
     }
 }

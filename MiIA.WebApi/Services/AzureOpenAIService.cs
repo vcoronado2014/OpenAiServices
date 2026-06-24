@@ -20,24 +20,17 @@ namespace MiIA.WebApi.Services
                 ?? throw new ArgumentNullException("Falta la ApiKey de Azure OpenAI.");
             string deploymentName = configuration["AzureOpenAI:DeploymentName"] ?? "gpt-4.1-mini";
 
-            // 1. Configuramos las opciones para obligar al SDK de Azure a usar la API más reciente
+            // Inicialización robusta con bypass de versión vía Reflexión para Microsoft Foundry
             AzureOpenAIClientOptions options = new AzureOpenAIClientOptions();
-
-            // Usamos reflexión para inyectar la versión de API "2024-10-01-preview" que Foundry necesita,
-            // evitando errores si el enum local de Visual Studio no está actualizado.
             typeof(AzureOpenAIClientOptions)
                 .GetProperty("ServiceVersion", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)?
                 .SetValue(options, "2024-10-01-preview");
 
-            // 2. Inicialización del cliente oficial apuntando al recurso unificado de Foundry
             AzureOpenAIClient azureClient = new AzureOpenAIClient(new Uri(endpoint), new System.ClientModel.ApiKeyCredential(apiKey), options);
-
-            // 3. Obtenemos el cliente para interacciones de chat usando el deployment de Foundry
             _chatClient = azureClient.GetChatClient(deploymentName);
         }
 
-
-        // Implementación Simple (Stateless)
+        // 1. Implementación Simple (Stateless - Una sola pregunta/respuesta)
         public async Task<string> ResponderConsultaAsincrona(string promptUsuario)
         {
             try
@@ -47,21 +40,32 @@ namespace MiIA.WebApi.Services
             }
             catch (System.ClientModel.ClientResultException ex) when (ex.Status == 429)
             {
+                // Error específico: Límite de cuota o Rate Limiting superado
                 return "En este momento el sistema está experimentando alta demanda. Por favor, intenta de nuevo en unos instantes.";
             }
             catch (System.ClientModel.ClientResultException ex)
             {
-                return $"Lo sentimos, ocurrió un problema técnico de conexión con el motor de IA Foundry. (Código: {ex.Status})";
+                // Errores de comunicación generales del endpoint unificado (ej. 401 Unauthorized, 404 DeploymentNotFound)
+                return $"Lo sentimos, ocurrió un problema técnico con el motor de IA Foundry. (Código de estado: {ex.Status})";
+            }
+            catch (TimeoutException)
+            {
+                return "La solicitud ha tardado demasiado tiempo en responder. Inténtalo nuevamente.";
             }
         }
 
-        // Implementación con Historial (Stateful)
+        // 2. Implementación con Historial (Stateful - Mantiene el contexto enviando la lista completa)
         public async Task<string> ResponderConHistorialAsincrona(List<ChatMessage> historialConversacion)
         {
             try
             {
+                // Le enviamos al SDK la lista completa estructurada de mensajes (System, User, Assistant)
                 ChatCompletion completion = await _chatClient.CompleteChatAsync(historialConversacion);
                 return completion.Content[0].Text;
+            }
+            catch (System.ClientModel.ClientResultException ex) when (ex.Status == 429)
+            {
+                return "Límite de peticiones excedido en el chat. Espera un momento antes de continuar la conversación.";
             }
             catch (System.ClientModel.ClientResultException ex)
             {
@@ -69,4 +73,5 @@ namespace MiIA.WebApi.Services
             }
         }
     }
+
 }
