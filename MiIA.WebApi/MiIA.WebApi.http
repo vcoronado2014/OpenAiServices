@@ -1,0 +1,6 @@
+@MiIA.WebApi_HostAddress = http://localhost:5296
+
+GET {{MiIA.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

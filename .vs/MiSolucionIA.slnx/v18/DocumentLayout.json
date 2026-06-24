@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|d:\\curso_ia_net8\\proyectos\\solucion_ia\\misolucionia\\miia.webapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|solutionrelative:miia.webapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|d:\\curso_ia_net8\\proyectos\\solucion_ia\\misolucionia\\miia.webapi\\models\\mensajedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|solutionrelative:miia.webapi\\models\\mensajedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|d:\\curso_ia_net8\\proyectos\\solucion_ia\\misolucionia\\miia.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|solutionrelative:miia.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|d:\\curso_ia_net8\\proyectos\\solucion_ia\\misolucionia\\miia.webapi\\services\\azureopenaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|solutionrelative:miia.webapi\\services\\azureopenaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|d:\\curso_ia_net8\\proyectos\\solucion_ia\\misolucionia\\miia.webapi\\services\\iaiassistantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|solutionrelative:miia.webapi\\services\\iaiassistantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vcoro\\AppData\\Roaming\\Microsoft\\UserSecrets\\4672be9c-431b-41b6-a413-638296759d48\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|d:\\curso_ia_net8\\proyectos\\solucion_ia\\misolucionia\\miia.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BE363B00-1D66-4E2C-8D93-29DD6FE67D01}|MiIA.WebApi\\MiIA.WebApi.csproj|solutionrelative:miia.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "MiIA.WebApi\\Controllers\\ChatController.cs",
+              "ToolTip": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "MiIA.WebApi\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAIwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:28:14.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MensajeDto.cs",
+              "DocumentMoniker": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\Models\\MensajeDto.cs",
+              "RelativeDocumentMoniker": "MiIA.WebApi\\Models\\MensajeDto.cs",
+              "ToolTip": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\Models\\MensajeDto.cs",
+              "RelativeToolTip": "MiIA.WebApi\\Models\\MensajeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:27:20.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "MiIA.WebApi\\Program.cs",
+              "ToolTip": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\Program.cs",
+              "RelativeToolTip": "MiIA.WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:25:38.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AzureOpenAIService.cs",
+              "DocumentMoniker": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\Services\\AzureOpenAIService.cs",
+              "RelativeDocumentMoniker": "MiIA.WebApi\\Services\\AzureOpenAIService.cs",
+              "ToolTip": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\Services\\AzureOpenAIService.cs",
+              "RelativeToolTip": "MiIA.WebApi\\Services\\AzureOpenAIService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:22:45.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAIAssistantService.cs",
+              "DocumentMoniker": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\Services\\IAIAssistantService.cs",
+              "RelativeDocumentMoniker": "MiIA.WebApi\\Services\\IAIAssistantService.cs",
+              "ToolTip": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\Services\\IAIAssistantService.cs",
+              "RelativeToolTip": "MiIA.WebApi\\Services\\IAIAssistantService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:21:50.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\vcoro\\AppData\\Roaming\\Microsoft\\UserSecrets\\4672be9c-431b-41b6-a413-638296759d48\\secrets.json",
+              "ToolTip": "C:\\Users\\vcoro\\AppData\\Roaming\\Microsoft\\UserSecrets\\4672be9c-431b-41b6-a413-638296759d48\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-24T22:19:36.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "MiIA.WebApi\\appsettings.json",
+              "ToolTip": "D:\\CURSO_IA_NET8\\PROYECTOS\\SOLUCION_IA\\MiSolucionIA\\MiIA.WebApi\\appsettings.json",
+              "RelativeToolTip": "MiIA.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-24T22:17:13.177Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
